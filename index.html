@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📘 Smart Study Planner</h1>
+  </header>
+
+  <main>
+    <h2>My Study Planner</h2>
+
+    <!-- Task Input Form -->
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Enter your study task" required>
+      <input type="date" id="taskDate" required>
+      <select id="taskPriority" required>
+        <option value="">Select Priority</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Filter Buttons -->
+    <div id="filterButtons">
+      <button type="button" onclick="filterTasks('all')">All</button>
+      <button type="button" onclick="filterTasks('pending')">Pending</button>
+      <button type="button" onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <h3>Progress</h3>
+    <div id="progressContainer">
+      <div id="progressBar">0%</div>
+    </div>
+
+    <!-- Search Tasks -->
+    <input type="text" id="searchInput" placeholder="Search tasks..." />
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

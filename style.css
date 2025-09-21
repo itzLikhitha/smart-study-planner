@@ -1,0 +1,175 @@
+/* ===== Body and Fonts ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* ===== Main Content ===== */
+main {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+/* ===== Form and Inputs ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+button {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #34495e;
+}
+
+/* ===== Filter Buttons ===== */
+#filterButtons {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#filterButtons button {
+  margin: 0 5px;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #3498db;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+#filterButtons button:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+/* ===== Progress Bar ===== */
+#progressContainer {
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  height: 20px;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background-color: #2c3e50;
+  border-radius: 5px;
+  text-align: center;
+  color: white;
+  line-height: 20px;
+}
+
+/* ===== Search Input ===== */
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 20px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* ===== Task List ===== */
+#taskList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+#taskList li:hover {
+  transform: scale(1.02);
+  cursor: pointer;
+}
+
+#taskList li.completed {
+  background-color: #95a5a6 !important;
+  color: #ecf0f1;
+  text-decoration: line-through;
+}
+
+#taskList button {
+  background-color: #e74c3c;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#taskList button:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* ===== Blinking Effect for Overdue Tasks ===== */
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.3; }
+  100% { opacity: 1; }
+}
+
+.blink {
+  animation: blink 1s infinite;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  main {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  input, select, button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  #filterButtons button {
+    margin: 3px 2px;
+    padding: 5px 8px;
+  }
+}
